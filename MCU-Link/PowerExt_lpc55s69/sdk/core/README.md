@@ -22,7 +22,7 @@ In this way we want to benefit user from below aspects:
 2. Provide flexibility for user to select needed projects to build their application.
 3. Provide ability for user to fetch needed project version to build their application.
 
-We also uses [Zephyr west tool](https://docs.zephyrproject.org/latest/guides/west/index.html) to do multi-repository management, it allows user to self create ```west.yml``` to select needed projects for downstream use. 
+We also uses [Zephyr west tool](https://docs.zephyrproject.org/latest/develop/west/index.html) to do multi-repository management, it allows user to self create ```west.yml``` to select needed projects for downstream use. 
 
 ## Overview
 This mcux-sdk project/repo provides the fundamental support for all NXP hot parts:
